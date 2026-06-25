@@ -1,0 +1,44 @@
+body {
+
+    font-family: serif;
+
+}
+
+h1 {
+
+    text-align: center;
+
+}
+
+main {
+
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+
+}
+
+section {
+
+    width: 400px;
+
+}
+
+button {
+
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+    padding: 8px;
+    text-align: left;
+    background: white;
+    border: 1px solid gray;
+    cursor: pointer;
+
+}
+
+button:hover {
+
+    background: #eeeeee;
+    
+}
